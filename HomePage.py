@@ -29,7 +29,7 @@ st.markdown("""
         --gradient-success: linear-gradient(135deg, #10b981 0%, #059669 100%);
         --gradient-warning: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
         --gradient-danger: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
-        --gradient-bg: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 20%, #cbd5e1 100%);
+       --gradient-bg: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 50%, #6ee7b7 100%);
         --glass-bg: rgba(255, 255, 255, 0.25);
         --glass-border: rgba(255, 255, 255, 0.3);
         --shadow-soft: 0 10px 25px rgba(0, 0, 0, 0.1);
